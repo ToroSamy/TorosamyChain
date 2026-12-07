@@ -11,7 +11,7 @@ import org.incendo.cloud.annotations.CommandDescription;
 import org.incendo.cloud.annotations.Permission;
 
 public class PlayerCommands {
-    @Command(value = "tc logging")
+    @Command(value = "chain logging")
     @Permission("torosamychain.logging")
     @CommandDescription("切换连锁伐木状态")
     public void logging(Player player) {
@@ -30,7 +30,7 @@ public class PlayerCommands {
         player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.disableLogging));
     }
 
-    @Command(value = "tc plant")
+    @Command(value = "chain plant")
     @Permission("torosamychain.plant")
     @CommandDescription("切换连锁种植状态")
     public void plant(Player player) {
@@ -49,7 +49,7 @@ public class PlayerCommands {
         player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.disablePlant));
     }
 
-    @Command(value = "tc farming")
+    @Command(value = "chain farming")
     @Permission("torosamychain.farming")
     @CommandDescription("切换连锁收获状态")
     public void farming(Player player) {
@@ -69,7 +69,7 @@ public class PlayerCommands {
     }
 
 
-    @Command(value = "tc mining")
+    @Command(value = "chain mining")
     @Permission("torosamychain.mining")
     @CommandDescription("切换连锁挖矿状态")
     public void mining(Player player) {
