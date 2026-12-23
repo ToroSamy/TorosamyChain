@@ -45,7 +45,7 @@ public class CropBreakChain extends BaseChain {
         BlockBreakListener.unIgnore(block);
 
         List<Block> blocks = TorosamyChainAPI.getNear(block).stream().map(CropBreakChain::getFarmBlock).filter(it -> {
-            if (isCrop(it) && !going.contains(it) && !it.getType().equals(Material.SUGAR_CANE)) {
+            if (it.getType() == block.getType() && isCrop(it) && !going.contains(it) && !it.getType().equals(Material.SUGAR_CANE)) {
                 return true;
             }
             if (it.getType().equals(Material.SUGAR_CANE) && it.getY() == block.getY() && !this.going.contains(it)) {

@@ -17,8 +17,8 @@ public class ConfigUtil {
 
     public static void initConfig() {
         configs.clear();
-        configs.add(new Config(mainConfig, new ConfigFile(TorosamyChain.instance, "config.yml")));
-        configs.add(new Config(langConfig, new ConfigFile(TorosamyChain.instance, "lang.yml")));
+        configs.add(new Config(mainConfig, new ConfigFile(TorosamyChain.getInstance(), "config.yml")));
+        configs.add(new Config(langConfig, new ConfigFile(TorosamyChain.getInstance(), "lang.yml")));
     }
 
     public static void reloadConfig() {

@@ -24,10 +24,10 @@ public class PlayerCommands {
         toggle = TorosamyChainAPI.getToggle(player.getName());
 
         if (toggle.toggleLogging()) {
-            player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.enableLogging));
+            player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.enableLogging));
             return;
         }
-        player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.disableLogging));
+        player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.disableLogging));
     }
 
     @Command(value = "chain plant")
@@ -43,10 +43,10 @@ public class PlayerCommands {
         toggle = TorosamyChainAPI.getToggle(player.getName());
 
         if (toggle.togglePlant()) {
-            player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.enablePlant));
+            player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.enablePlant));
             return;
         }
-        player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.disablePlant));
+        player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.disablePlant));
     }
 
     @Command(value = "chain farming")
@@ -62,10 +62,10 @@ public class PlayerCommands {
         toggle = TorosamyChainAPI.getToggle(player.getName());
 
         if (toggle.toggleFarming()) {
-            player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.enableFarming));
+            player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.enableFarming));
             return;
         }
-        player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.disableFarming));
+        player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.disableFarming));
     }
 
 
@@ -82,9 +82,9 @@ public class PlayerCommands {
         toggle = TorosamyChainAPI.getToggle(player.getName());
 
         if (toggle.toggleMining()) {
-            player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.enableMining));
+            player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.enableMining));
             return;
         }
-        player.sendMessage(MessageUtil.format(ConfigUtil.langConfig.disableMining));
+        player.sendMessage(MessageUtil.component(ConfigUtil.langConfig.disableMining));
     }
 }

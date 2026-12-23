@@ -8,8 +8,8 @@ import net.torosamy.torosamyChain.listener.UpdateListener;
 
 public class ListenerUtil {
     public static void registerListener() {
-        TorosamyChain.instance.getServer().getPluginManager().registerEvents(new BlockBreakListener(), TorosamyChain.instance);
-        TorosamyChain.instance.getServer().getPluginManager().registerEvents(new UpdateListener(), TorosamyChain.instance);
-        TorosamyChain.instance.getServer().getPluginManager().registerEvents(new BlockInteractListener(), TorosamyChain.instance);
+        TorosamyChain.getInstance().getServer().getPluginManager().registerEvents(new BlockBreakListener(), TorosamyChain.getInstance());
+        TorosamyChain.getInstance().getServer().getPluginManager().registerEvents(new UpdateListener(), TorosamyChain.getInstance());
+        TorosamyChain.getInstance().getServer().getPluginManager().registerEvents(new BlockInteractListener(), TorosamyChain.getInstance());
      }
 }

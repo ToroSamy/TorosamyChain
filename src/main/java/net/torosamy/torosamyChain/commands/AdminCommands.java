@@ -15,7 +15,7 @@ public class AdminCommands {
     public void reloadConfig(CommandSender sender) {
         ConfigUtil.reloadConfig();
         
-        sender.sendMessage(MessageUtil.format(ConfigUtil.langConfig.reloadMessage));
+        sender.sendMessage(MessageUtil.component(ConfigUtil.langConfig.reloadMessage));
     }
     
     @Command(value = "chain disable")

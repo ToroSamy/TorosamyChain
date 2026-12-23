@@ -9,7 +9,7 @@ import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class TorosamyChain extends JavaPlugin {
-    public static TorosamyChain instance;
+    private static TorosamyChain instance;
     
     @Override
     public void onEnable() {
@@ -20,7 +20,7 @@ public final class TorosamyChain extends JavaPlugin {
         SchedulerUtil.registerScheduler();
         ListenerUtil.registerListener();
 
-        Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&a插件 &eTorosamyChain &a成功开启喵~"));
+        Bukkit.getConsoleSender().sendMessage(MessageUtil.component("&b[服务器娘]&a插件 &eTorosamyChain &a成功开启喵~"));
  
     }
 
@@ -28,7 +28,11 @@ public final class TorosamyChain extends JavaPlugin {
     public void onDisable() {
         ConfigUtil.saveConfig();
 
-        Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&c插件 &eTorosamyChain &c成功关闭喵~"));
-        Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&c作者 &eTorosamy|yweiyang"));
+        Bukkit.getConsoleSender().sendMessage(MessageUtil.component("&b[服务器娘]&c插件 &eTorosamyChain &c成功关闭喵~"));
+        Bukkit.getConsoleSender().sendMessage(MessageUtil.component("&b[服务器娘]&c作者 &eTorosamy|yweiyang"));
+    }
+
+    public static TorosamyChain getInstance() {
+        return instance;
     }
 }
